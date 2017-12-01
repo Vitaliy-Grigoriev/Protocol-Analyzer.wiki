@@ -1,5 +1,3 @@
-# Welcome to the Protocol Analyzer Framework Wiki!
-
 ## Type of commits:
     1. [LIB]:      Changes in the library of framework.
     2. [TEST]:     Changes in the test sets or in the analyzers scripts.
