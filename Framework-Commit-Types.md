@@ -12,4 +12,5 @@
     5. [STYLE]:         Changes related to the whole project code style refactoring.
     5. [CONFIG]:        Changes in the configurations of the scanner.
     6. [SCANNER]:       Changes in the main scanner module of the framework.
-    7. [REFACTORING]:   Changes related to the whole project code refactoring.
+    7. [COMMENTS]:      Changes in comments to the source code.
+    8. [REFACTORING]:   Changes related to the whole project code refactoring.
