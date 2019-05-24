@@ -12,6 +12,9 @@
     5. [STYLE]:         Changes related to the whole project code style refactoring.
     5. [CONFIG]:        Changes in the configurations of the scanner.
     6. [SCANNER]:       Changes in the main scanner module of the framework.
-       a. [/SETTINGS]     Changes in the settings classes.
+       a. [/SETTING]      Changes in the settings classes.
+       b. [/CONFIG]       Changes in the configs classes.
+       c. [/PARSER]       Changes in the parser classes.
+       d. [/BACKGROUND]   Changes in the any background classes.
     7. [COMMENTS]:      Changes in comments to the source code.
     8. [REFACTORING]:   Changes related to the whole project code refactoring.
